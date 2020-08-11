@@ -4,8 +4,8 @@
 3. Reviewer: When you pull a request please add reviewer so that GitHub will notice the reviewer to review.
 4. Merging: When the reviewer merges the code he needs to download, run, and test it.
 
-What does the API structure look like?
+**What does the API structure look like?**
 ![](https://github.com/Full-Stack-DevOps-Research-Group/Library/blob/master/docs/API.png)
 
-What do branches merging look like?
+**What do branches merging look like?**
 ![](https://github.com/Full-Stack-DevOps-Research-Group/Library/blob/master/docs/Branch.png)
