@@ -4,3 +4,4 @@
 3. Reviewer: When you pull a request please add reviewer so that GitHub will notice the reviewer to review.
 4. Merging: When the reviewer merges the code he needs to download, run, and test it.
 ![](https://github.com/Full-Stack-DevOps-Research-Group/Library/blob/master/docs/API.png)
+![](https://github.com/Full-Stack-DevOps-Research-Group/Library/blob/master/docs/Branch.png)
