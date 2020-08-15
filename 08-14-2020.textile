@@ -1,0 +1,10 @@
+To do list:
+1. Create a swagger UI
+2. We choose to use React framwork
+3. Create a schema for our library
+
+For our teams: 
+1.Each teammate should has couple small milestones for theirself. We can reach some goals each week. 
+2.Do not wait until the next meeting to share your work. Please communicate with your teammates frequently.
+3.If you got stuck, please post your questions on slack, your mentor and teammates are willing to help you to solve it. 
+4.A reminder for our teammates, this is week 6 as our school calendar, we should at least create a demo at week 10. 
